@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Weight Converter</title>
+</head>
+<body>
+    <section class="main-container">
+        <div class="weight-converter">
+            <h1>Weight Converter</h1>
+            <div class="converter">
+                <input type="number" id="kg" placeholder="შეიყვანეთ კილოგრამი..." value="51">
+            </div>
+            <div class="btn-container">
+                <button id="convert-btn">გამოთვლა</button>
+            </div>
+            <div class="results">
+                <div class="card pounds">
+                    <label>Pounds:</label>
+                    <input type="number" id="pnds" readonly>
+                </div>
+                <div class="card ounces">
+                    <label>Ounces:</label>
+                    <input type="number" id="oncs" readonly>
+                </div>
+                <div class="card grams">
+                    <label>Grams:</label>
+                    <input type="number" id="gr" readonly>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="js/script.js"></script>
+</body>
+</html>
